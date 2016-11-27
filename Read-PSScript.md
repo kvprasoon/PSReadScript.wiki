@@ -28,7 +28,7 @@ Executes script as usual and shows the Script output,Errors and Error occured li
 
 Execute script as usual and shows the Script output and error details as plain text table by hiding Error occured.
 
-###Example 6
+### Example 6
 `PS C:\> Read-PSScript -Script .\test.ps1 -ExecuteAndShowBadLineAs TextTable -HideError -HideOutput`
 
 Execures the script as ususal and shows only the error details as plaint text table by hiding script output and error occurred.
