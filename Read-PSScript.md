@@ -1,5 +1,3 @@
-# PSReadScript
-
 ## Description
 This cmdlet shows the specified script by adding line numbers and error occurred lines as per the parameters specified.
 This cmdlet has three parameter sets and parameter '-Script' is the only Mandatory parameter.This functionality will 
