@@ -16,4 +16,4 @@ Reads and outputs with line numbers and the line of occurence of the string 'Pow
 ### Example
 PS C:\> Read-PSFile -LookupPath -Type '.xml' -String 'Schema'
 
-Reads all .ml files under -path c:\Files and outputs the occurence of the -String 'Schema' in all .xml files with filename
+Reads all .xml files under -path c:\Files and outputs the occurence of the -String 'Schema' in all .xml files with filename
