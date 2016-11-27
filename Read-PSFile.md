@@ -1,4 +1,3 @@
-# PSReadScript
 ## Description
 This cmdlet shows the specified Script by adding line numbers,by default it will search in current directory for
 .ps1 script and shows the occurence with line numbers for each file with file name.
